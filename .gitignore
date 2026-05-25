@@ -9,3 +9,6 @@ server.js
 package*.json
 test_screenshot.png
 daum_session.json
+captures_slim/
+embed_images.js
+make_slim.js
