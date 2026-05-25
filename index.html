@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>상대원2구역 조합 카페 아카이브</title>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<header>
+  <div class="header-inner">
+    <h1>상대원2구역 주택재개발정비사업조합<br><span>카페 아카이브 (2022.03.01 이후)</span></h1>
+    <div class="header-meta" id="headerMeta">로딩 중...</div>
+  </div>
+</header>
+
+<nav class="tabs">
+  <button class="tab active" data-tab="timeline">전체 시간순</button>
+  <button class="tab" data-tab="boards">게시판별</button>
+  <button class="tab" data-tab="search">검색/필터</button>
+</nav>
+
+<!-- 전체 시간순 탭 -->
+<section id="tab-timeline" class="tab-content active">
+  <div class="list-container">
+    <div class="list-header">
+      <span id="timelineCount"></span>
+    </div>
+    <div id="timelineList" class="post-list"></div>
+    <div class="pagination" id="timelinePaging"></div>
+  </div>
+</section>
+
+<!-- 게시판별 탭 -->
+<section id="tab-boards" class="tab-content">
+  <div class="board-grid" id="boardGrid"></div>
+  <div class="list-container" id="boardPostsContainer" style="display:none">
+    <div class="list-header">
+      <button id="backToBoards">← 게시판 목록</button>
+      <span id="boardPostsTitle"></span>
+      <span id="boardPostsCount"></span>
+    </div>
+    <div id="boardPostsList" class="post-list"></div>
+    <div class="pagination" id="boardPaging"></div>
+  </div>
+</section>
+
+<!-- 검색/필터 탭 -->
+<section id="tab-search" class="tab-content">
+  <div class="search-bar">
+    <div class="filter-row">
+      <label>날짜 시작 <input type="date" id="filterFrom" value="2022-03-01"></label>
+      <label>날짜 종료 <input type="date" id="filterTo"></label>
+      <label>게시판
+        <select id="filterBoard">
+          <option value="">전체</option>
+          <option value="CpEC">사업진행사항</option>
+          <option value="CpL0">공문서(수신)</option>
+          <option value="CpLL">공문서(발신)</option>
+          <option value="CpLV">이사회 의사록</option>
+          <option value="CpMQ">대의원회 의사록</option>
+          <option value="CpOd">계약서</option>
+          <option value="CkgU">우리들의 이야기</option>
+        </select>
+      </label>
+      <label>키워드 <input type="text" id="filterKeyword" placeholder="제목 검색..."></label>
+      <button id="searchBtn">검색</button>
+    </div>
+  </div>
+  <div class="list-container">
+    <span id="searchCount"></span>
+    <div id="searchList" class="post-list"></div>
+    <div class="pagination" id="searchPaging"></div>
+  </div>
+</section>
+
+<!-- 글 보기 모달 -->
+<div id="postModal" class="modal" style="display:none">
+  <div class="modal-overlay" id="modalOverlay"></div>
+  <div class="modal-content">
+    <div class="modal-header">
+      <button id="modalClose">✕ 닫기</button>
+      <span id="modalBoardName"></span>
+      <button id="modalDownload">💾 다운로드</button>
+    </div>
+    <div class="modal-meta">
+      <h2 id="modalTitle"></h2>
+      <div class="modal-info">
+        <span id="modalDate"></span>
+        <span id="modalAuthor"></span>
+        <a id="modalOrigUrl" href="#" target="_blank">원본 Daum 링크 ↗</a>
+      </div>
+    </div>
+    <div class="modal-body">
+      <iframe id="modalFrame" src="" style="width:100%;height:70vh;border:none;background:#fff;"></iframe>
+    </div>
+    <div class="modal-nav">
+      <button id="modalPrev">← 이전 글</button>
+      <span id="modalIndex"></span>
+      <button id="modalNext">다음 글 →</button>
+    </div>
+  </div>
+</div>
+
+<script src="assets/app.js"></script>
+</body>
+</html>

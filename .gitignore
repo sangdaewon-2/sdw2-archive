@@ -1,0 +1,11 @@
+﻿node_modules/
+*.py
+*.txt
+_compact_posts.json
+_inject_*.txt
+_jszip_*.txt
+capture.js
+server.js
+package*.json
+test_screenshot.png
+daum_session.json
