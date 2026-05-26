@@ -1,16 +1,105 @@
-<html lang="ko"><head>
+<!--CAPTURED_OK--><!DOCTYPE html><html lang="ko"><head><meta charset="UTF-8"><title></title><style>body{font-family:sans-serif;padding:20px;max-width:900px;margin:0 auto}.meta{color:#666;margin-bottom:20px;padding-bottom:10px;border-bottom:1px solid #eee}img{max-width:100%;height:auto}</style></head><body><div class="meta"><h2></h2><p>작성자:  | 날짜: </p><p><a href="https://cafe.daum.net/sdw2/CkgU/694" target="_blank">원본 링크 ↗</a></p></div><div id="content"><html lang="ko"><head><script type="text/javascript">
+var CAFEAPP = {
+    ISCUBE : false,
+    DEFAULTFONTSIZE : '9',
+    GRPID : "1UMov",
+    GRPID_PK : "",
+    GRPNAME : "$esc.javascript($!{GRPNAME})",
+    FLDID : "",
+    FLDTYPE : "",
+    FLD_SHRTCMTPERMROLENAME : "",
+    SUB_LAYOUT_TYPE : "",
+    SUB_WIDTH_TYPE : "",
+    CAFE_ENCRYPT_LOGIN_USERID : "",
+    IS_NO_AUTH_SIMPLEID : false,
+    MEMBER_MEMBER : false,
+    CAFEINFO_currentPublic : false,
+    CAFEON : false,
+    NOT_EDITOR : true,
+    FORM_stipulation : true,
+    MEMBER_NICKNAME : "$esc.javascript($StringConverter.decodeUnicode($!MEMBER.nickname))",
+    MEMBER_ROLECODE : "",
+    MEMBER_ROLENAME : "",
+    MEMBER_MAIL_SENDABLE : '',
+    CAFEINFO_sleep : false,
+    GRPCODE : "sdw2",
+    CAFE_TEMPLATE_TYPE_CODE : "",
+    CATEID : "",
+	CAFE_HOST : "",
+    FANCAFE_HOST : "",
+    LOGIN_URL : "",
+	MSGBOX_URL: "",
+	NICKCOVERNAME : "",
+	CAFE_TOP_HOST: "https://top.cafe.daum.net",
+	KAKAO_TV_WEB_HOST: "",
+	KAKAO_TV_PLAY_HOST: ""
+};
+</script>
 
 
 <meta http-equiv="content-type" content="text/html; charset=utf-8">
 <meta name="description" content="모든 이야기의 시작, Daum 카페">
 
 <meta name="robots" content="noindex">
-
-
-
-
+<link rel="stylesheet" type="text/css" href="//t1.daumcdn.net/cafe_cj/pcweb/build/css/2009/cafemsg-dadfd5510b.min.css">
+<script src="//t1.daumcdn.net/cafe_cj/pcweb/js/1/jquery-1.12.4.min.js"></script>
+<script type="text/javascript" src="//t1.daumcdn.net/cafe_cj/pcweb/build/js/2009/common-d0ab270e7c.js" charset="UTF-8"></script>
+<script type="text/javascript" src="//t1.daumcdn.net/cafe_cj/pcweb/build/js/2009/url_reloader-5294b589a8.js"></script>
 <title>Daum 카페</title>
+<script type="text/javascript">//<![CDATA[
+document.domain="daum.net";
+// 최초 팝업 페이지 진입 시 플래그 설정
 
+function openRealNameCheckPopup(returnUrl){
+	
+	window.open('https://member.daum.net/namecheck.daum?svcCode=2&rtnUrl=' + returnUrl,'popup_name', 'width=1020, height=875, resizable=no, scrollbar=no, status=yes');
+}
+
+function goCafeHome() {
+    var url = "https://" + document.location.host +  "/_c21_/home?grpid=1UMov";
+    document.location.href = url;
+}
+
+function closeWindow() {
+	if (window.parent) {
+		window.parent.close();
+	}
+	window.close();
+}
+
+function checkHistory() {
+	const originUrl = sessionStorage.getItem("POPUP_ORIGIN");
+
+	if (location.href !== originUrl) {
+		history.back();
+		return;
+	}
+
+	window.close();
+}
+
+function cancelJoin() {
+	const form = document.createElement('form');
+    form.method = 'post';
+    form.action = '/_c21_/cancel_join_waiting?grpid=1UMov';
+    
+	const tokenInput = document.createElement('input');
+    tokenInput.type = 'hidden';
+    tokenInput.name = 'token';
+    tokenInput.value = '';
+    
+    form.appendChild(tokenInput);
+    document.body.appendChild(form);
+    form.submit();
+}
+
+function goBrowserSupportPage() {
+	location.href = "https://top.cafe.daum.net/_c21_/ie_support_keditor";
+}
+
+UrlReloader.clear();
+//]]>
+</script>
 </head>
 
 <body>
@@ -34,8 +123,37 @@
 	</div>
 </div>
 <div id="wrapMinidaum"></div>
+<script type="text/javascript">
+	// iframe이 아닌 경우에만 미니다음 로드
+	if (window.self === window.top) {
+		var minidaum_options = {
+			// logout 시 return url 변경 여부 flag : default: false - 다음탑으로 이동
+			enableLogoutRetun: false, // false - 다음탑으로 이동, true - 현재페이지 혹은 returnUrl 값으로 이동
+			returnUrl: '', // default - 현재페이지(window.location.href)
+
+			// 실시간 이슈 사용 여부, default: false
+			disableHotissue: true, // false일 경우 사용, true일 경우 미사용
+
+			// 로고 사용 여부, default: false
+			disableLogo: false, // false일 경우 사용, true일 경우 미사용
+
+			// 티아라 사용 여부, default: false
+			disableTracker: true, // false일 경우 사용, true일 경우 미사용
+
+			// 플래시에 의한 레이어 가림 현상 방지 사용 여부, default: false
+			enableShield: false // false일 경우 미사용, true일 경우 사용
+		}
+
+		var script = document.createElement('script');
+		script.src = 'https://go.daum.net/minidaum_pc.daum';
+		script.charset = 'utf-8';
+		script.type = 'text/javascript';
+		script.async = true;
+		script.defer = true;
+		document.body.appendChild(script);
+	}
+</script>
 
 
 
-
-</body></html>
+</body></html></div></body></html>
